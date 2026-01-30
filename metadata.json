@@ -1,0 +1,5 @@
+{
+  "name": "ISRO-NWD Mission Control",
+  "description": "Internal operating system for PROJECT PORUS. Classified access only. Monitoring, archival, and vessel tracking interface.",
+  "requestFramePermissions": []
+}
